@@ -1,5 +1,5 @@
 [project]
-name = "cfbd-mcp-server"
+name = "iflow-mcp_cfbd-mcp-server"
 version = "0.5.0"
 description = "Interact with the College Football Data API via the Claude Desktop."
 readme = "README.md"
@@ -17,3 +17,6 @@ build-backend = "hatchling.build"
 
 [project.scripts]
 cfbd-mcp-server = "cfbd_mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cfbd_mcp_server"]
